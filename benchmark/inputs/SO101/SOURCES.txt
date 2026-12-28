@@ -1,0 +1,41 @@
+SO-101 Vision Wrist | Références de conception
+
+Les fichiers du dossier references/ sont les originaux du SO-101 Follower
+et du support caméra de TheRobotStudio. Ils servent de références pour créer
+les deux nouvelles pièces. Aucun prototype n’est inclus.
+
+Dépôt public de TheRobotStudio
+https://github.com/TheRobotStudio/SO-ARM100
+Licence Apache 2.0 incluse dans references/LICENSE.
+Guide de montage
+https://huggingface.co/docs/lerobot/main/en/assemble_so101
+
+Contrôles préalables
+Les quatre STEP ont été ouverts dans CadQuery et contiennent chacun un solide
+valide. Le support caméra de référence présente quatre perçages de diamètre
+nominal 2 mm. Leurs axes forment un carré de 27 mm de côté. Cette mesure
+concerne la CAO du support. L’entraxe de la caméra physique reste à confirmer.
+Les dimensions du STEP du mors mobile sont de 22,3 × 92 × 48 mm. Son maillage
+de simulation mesure environ 0,0223 × 0,092 × 0,048 m.
+Les treize fichiers de maillage référencés dans l’URDF sont fournis.
+
+Chemins de la branche main et identifiants de contenu Git
+261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64  LICENSE
+2e8f76af555c866ec8b22218230e3bf9741a142e  Optional/SO101_Wrist_Cam_Hex-Nut_Mount_32x32_UVC_Module/stl/SO-ARM101_camera_wrist_mount.step
+41dc6a4ce0ae72103e1df6effd7d4170b6ba10b1  STEP/SO101/Follower_Specific/Moving_Jaw_SO101.step
+b79822532ff50b1afd07748eb556239b650ad2c4  STEP/SO101/Follower_Specific/Wrist_Roll_Follower_SO101.step
+cb05d3649843fdc040cb86f773ba50b77e0209bd  STEP/SO101/Wrist_Roll_Pitch_SO101.step
+cac2b8dd98d3d8a6dcdf429b36aaa4b576d82041  Simulation/SO101/assets/base_motor_holder_so101_v1.stl
+ed10aa61d1181f8001c908ee5cae5c4f970ba417  Simulation/SO101/assets/base_so101_v2.stl
+9eaf67243a5ffc2dacb3fbd026b4c0620adcdd66  Simulation/SO101/assets/motor_holder_so101_base_v1.stl
+d0aa18b15a9cd63f41fa4d48e82df7a3b618c75d  Simulation/SO101/assets/motor_holder_so101_wrist_v1.stl
+7e8736686592072cf34c7f6e2e6e88f8a3ba60bb  Simulation/SO101/assets/moving_jaw_so101_v1.stl
+5c05dee570623f62c4ab7597d76c7bdea20eacea  Simulation/SO101/assets/rotation_pitch_so101_v1.stl
+2a89597702f5ec6849b6b1b894c867b35b98ca42  Simulation/SO101/assets/sts3215_03a_no_horn_v1.stl
+fe05403dbfac7a26822b8c8cd0fc3d5288a69fc8  Simulation/SO101/assets/sts3215_03a_v1.stl
+480e0583c8bb27ff9affefbebee72b784fb054c8  Simulation/SO101/assets/under_arm_so101_v1.stl
+9c0f9b275a51f720476e529c92193f4f69d4784c  Simulation/SO101/assets/upper_arm_so101_v1.stl
+4dba1f22b01ab9afef2466872fcb3e1efca89e38  Simulation/SO101/assets/waveshare_mounting_plate_so101_v2.stl
+123ce374ad3efc240e4d7022f31314e59fe4b0c0  Simulation/SO101/assets/wrist_roll_follower_so101_v1.stl
+ac5172a35e6da3e9fdea21e25803f23cc61e31f1  Simulation/SO101/assets/wrist_roll_pitch_so101_v2.stl
+9552a231d8b23bed68ec15779eba620c5d875ec4  Simulation/SO101/so101_new_calib.urdf

@@ -1,0 +1,107 @@
+A_Wrist_Adapter J6_STS3215_gabarit 0.1
+A_Wrist_Adapter J5_Palonnier 0.0
+A_Wrist_Adapter J5_M3_centre 0.299
+A_Wrist_Adapter J5_M3_1 0.0
+A_Wrist_Adapter J6_M2_1 0.0
+A_Wrist_Adapter J5_M3_2 0.0
+A_Wrist_Adapter J6_M2_2 0.0
+A_Wrist_Adapter J5_M3_3 0.0
+A_Wrist_Adapter J6_M2_3 0.0
+A_Wrist_Adapter J5_M3_4 0.0
+A_Wrist_Adapter J6_M2_4 0.0
+B_Camera_Holder J6_Palonnier_actif 0.0
+B_Camera_Holder J6_Palonnier_passif 0.0
+B_Camera_Holder J6_M3_A1 0.0
+B_Camera_Holder J6_M3_P1 0.0
+B_Camera_Holder J6_M3_A2 0.0
+B_Camera_Holder J6_M3_P2 0.0
+B_Camera_Holder J6_M3_A3 0.0
+B_Camera_Holder J6_M3_P3 0.0
+B_Camera_Holder J6_M3_A4 0.0
+B_Camera_Holder J6_M3_P4 0.0
+B_Camera_Holder PCB_Entretoise_1 0.0
+B_Camera_Holder PCB_Ecrou_1 0.0
+B_Camera_Holder PCB_M2_1 0.175
+B_Camera_Holder PCB_Entretoise_2 0.0
+B_Camera_Holder PCB_Ecrou_2 0.0
+B_Camera_Holder PCB_M2_2 0.175
+B_Camera_Holder PCB_Entretoise_3 0.0
+B_Camera_Holder PCB_Ecrou_3 0.0
+B_Camera_Holder PCB_M2_3 0.175
+B_Camera_Holder PCB_Entretoise_4 0.0
+B_Camera_Holder PCB_Ecrou_4 0.0
+B_Camera_Holder PCB_M2_4 0.175
+B_Camera_Holder USB_Boucle_ideale 0.0
+B_Camera_Holder USB_Collier_gabarit 0.0
+J4_Berceau_STEP J5_STS3215_gabarit 0.0
+J6_STS3215_gabarit J6_M3_centre 0.0
+J6_STS3215_gabarit J6_M2_1 0.0
+J6_STS3215_gabarit J6_M2_2 0.0
+J6_STS3215_gabarit J6_M2_3 0.0
+J6_STS3215_gabarit J6_M2_4 0.0
+J6_STS3215_gabarit J6_Prise_bus_hyp 0.0
+J5_STS3215_gabarit J5_M3_centre 0.0
+J5_Palonnier J5_M3_centre 0.0
+J5_Palonnier J5_M3_1 0.0
+J5_Palonnier J5_M3_2 0.0
+J5_Palonnier J5_M3_3 0.0
+J5_Palonnier J5_M3_4 0.0
+J6_Palonnier_actif J6_M3_centre 0.0
+J6_Palonnier_actif J6_M3_A1 0.0
+J6_Palonnier_actif J6_M3_A2 0.0
+J6_Palonnier_actif J6_M3_A3 0.0
+J6_Palonnier_actif J6_M3_A4 0.0
+J6_Palonnier_passif J6_M3_P1 0.0
+J6_Palonnier_passif J6_M3_P2 0.0
+J6_Palonnier_passif J6_M3_P3 0.0
+J6_Palonnier_passif J6_M3_P4 0.0
+J6_Prise_bus_hyp J6_Depart_bus_hyp 0.0
+PCB_Entretoise_1 Camera_PCB 0.0
+PCB_M2_1 Camera_PCB 0.0
+PCB_Entretoise_2 Camera_PCB 0.0
+PCB_M2_2 Camera_PCB 0.0
+PCB_Entretoise_3 Camera_PCB 0.0
+PCB_M2_3 Camera_PCB 0.0
+PCB_Entretoise_4 Camera_PCB 0.0
+PCB_M2_4 Camera_PCB 0.0
+Camera_PCB Camera_Composants 0.0
+Camera_PCB Camera_Prise_USB 0.0
+Camera_PCB Camera_Objectif 0.0
+Camera_Prise_USB USB_Boucle_ideale 0.0
+USB_Boucle_ideale USB_Collier_gabarit 0.001
+Camera_Objectif Camera_Lentille 0.0
+board plug elect optic boardfix
+A 29.38218777584409
+bus 40.0
+B 0.0
+usb 0.0
+casebolt 31.847829910418678
+B bolt
+A 4.051264657371234
+bus 1.086406846288444
+B 0.0
+usb 0.0
+casebolt 18.31107195598559
+usb
+A 35.53313447586537
+bus 23.84902516334666
+B 0.0
+casebolt 40.0
+bus
+A 3.1999998092651367
+B 1.086406846288444
+usb 23.84902516334666
+casebolt 14.417451707386144
+A
+bus 3.1999998092651367
+B 4.051264657371234
+usb 35.53313447586537
+casebolt 0.0
+casebolt
+A 0.0
+bus 14.417451707386144
+B 18.31107195598559
+usb 40.0
+nominal wrist [[-35.85917  18.67161 -35.3    ]
+ [ -0.2      96.49973  27.     ]] [[-32.6  25.1 -35.3]
+ [ -7.8  59.8  10.1]]

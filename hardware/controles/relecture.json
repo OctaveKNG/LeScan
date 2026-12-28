@@ -1,0 +1,78 @@
+{
+  "Wrist_Adapter": {
+    "solides": 1,
+    "valides": true,
+    "triangles": 12980,
+    "bound_mm": [
+      [
+        -21.4,
+        -13.65,
+        0.0
+      ],
+      [
+        21.4,
+        24.4,
+        29.3
+      ]
+    ],
+    "volume_mm3": 10150.597,
+    "edges_bad": 0,
+    "orientation_bad": 0,
+    "degenerate": 0,
+    "shells": 1,
+    "volume_STEP": 10150.844,
+    "boite_STEP": [
+      [
+        -36.5,
+        -13.65,
+        -21.4
+      ],
+      [
+        -7.2,
+        24.4,
+        21.4
+      ]
+    ],
+    "ecart_boite_mm": 0.0
+  },
+  "Camera_Holder": {
+    "solides": 1,
+    "valides": true,
+    "triangles": 16788,
+    "bound_mm": [
+      [
+        -16.6,
+        -27.5,
+        0.0
+      ],
+      [
+        34.0,
+        27.5,
+        57.54987
+      ]
+    ],
+    "volume_mm3": 16558.811,
+    "edges_bad": 0,
+    "orientation_bad": 0,
+    "degenerate": 0,
+    "shells": 1,
+    "volume_STEP": 16559.387,
+    "boite_STEP": [
+      [
+        -16.6,
+        -47.0,
+        -27.5
+      ],
+      [
+        34.0,
+        10.55,
+        27.5
+      ]
+    ],
+    "ecart_boite_mm": 0.0001
+  },
+  "Assembly": {
+    "solides": 47,
+    "valides": true
+  }
+}

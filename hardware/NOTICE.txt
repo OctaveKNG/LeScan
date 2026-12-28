@@ -1,0 +1,11 @@
+SO-101 Vision Wrist V1, prototype numérique dérivé pour SO-101 Follower.
+Les fichiers sous references sont les fichiers fournis de TheRobotStudio / SO-ARM100.
+Origine et identifiants Git dans SOURCES.txt. Licence Apache 2.0 dans references/LICENSE.
+https://github.com/TheRobotStudio/SO-ARM100
+Le guide de montage de référence est consultable sur https://huggingface.co/docs/lerobot/main/en/assemble_so101
+Modifications V1 du 28 décembre 2026
+- Wrist_Adapter réemploie le noyau d'interface de Wrist_Roll_Follower_SO101, avec support et dégagements redessinés.
+- Camera_Holder remplace Moving_Jaw, avec interfaces reconstruites et cadre caméra original.
+- Assembly contient Wrist_Roll_Pitch_SO101 replacé, les nouvelles pièces et des gabarits de montage.
+- robot/vision.urdf dérive de so101_new_calib.urdf, conserve J1-J5, remplace la pince et ajoute les repères caméra.
+- Vues, plans et tests produits à partir de ces modèles. Aucun changement dans les originaux redistribués.

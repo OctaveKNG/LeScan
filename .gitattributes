@@ -1,0 +1,15 @@
+*.py text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
+*.stl binary
+*.npz binary
+*.step -text
+*.urdf -text
+*.csv -text
+*.pdf binary
+*.gif binary
+*.jpg binary
+hardware/references/** linguist-vendored
+benchmark/inputs/** linguist-vendored
+hardware/controles/** linguist-generated
+benchmark/out/** linguist-generated

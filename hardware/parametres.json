@@ -1,0 +1,10 @@
+{
+ "carte":[32,32,1.6], "entraxe":[27,27], "trou_carte":2.2,
+ "objectif_xz":[0,0], "objectif_DH":[17,15], "composants_XHZ":[16,6,19],
+ "prise_XHZ":[9,8,9], "prise_bord":18, "prise_z":0, "sens_sortie_X":1,
+ "cable_D":3.4, "cable_decalage":5, "guide_X":30, "boucle_R":17,
+ "champ_HV":[70,54], "distance_dos":51, "entretoise":4, "cadre_ep":4.5,
+ "passage_M2":2.35, "passage_M3":3.3, "lamage_M3":5.9, "lamage_M2":4.6,
+ "jeu_flanc":0.1, "jeu_fond":0.3, "vis_carte":12, "ecrou_plats":4,
+ "buse":0.4, "couche":0.2
+}

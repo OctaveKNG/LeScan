@@ -1,0 +1,13 @@
+piece,axe,rotation_deg,appui_mm2,surplomb_mm2
+Wrist_Adapter,x,0,407.27,743.18
+Wrist_Adapter,x,180,407.27,744.11
+Wrist_Adapter,x,90,79.15,1192.22
+Wrist_Adapter,x,-90,62.2,1212.84
+Wrist_Adapter,y,90,185.43,644.05
+Wrist_Adapter,y,-90,429.92,214.67
+Camera_Holder,x,0,881.41,1634.18
+Camera_Holder,x,180,848.22,1668.11
+Camera_Holder,x,90,1182.09,555.0
+Camera_Holder,x,-90,4.1,1527.51
+Camera_Holder,y,90,79.78,1269.5
+Camera_Holder,y,-90,288.65,882.41

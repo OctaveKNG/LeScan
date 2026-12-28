@@ -1,0 +1,34 @@
+{
+  "Wrist_Adapter": {
+    "appui_mm2": 429.92,
+    "surplomb_projete_par_5mm": [
+      85.03,
+      52.84,
+      23.07,
+      28.4,
+      23.07,
+      1.12,
+      0.0
+    ],
+    "surplomb_projete_total_mm2": 213.53
+  },
+  "Camera_Holder": {
+    "appui_mm2": 1182.09,
+    "surplomb_projete_par_5mm": [
+      171.46,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      25.23,
+      124.83,
+      114.9,
+      24.4,
+      93.91,
+      0.0,
+      0.0
+    ],
+    "surplomb_projete_total_mm2": 554.73
+  }
+}
