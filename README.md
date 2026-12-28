@@ -18,7 +18,7 @@ LeScan is a reversible, two-part conversion of the **SO-101 Follower** for resea
 
 | The complete arm | Joint 6 in motion |
 | :---: | :---: |
-| ![LeScan arm with its camera tilted down](docs/bras_complet.jpg) | ![CAD sweep showing the camera holder rotating around the final servo](docs/tilt.gif) |
+| <img src="docs/bras_complet.jpg" width="460" alt="LeScan arm with its camera tilted down"> | <img src="docs/tilt.gif" width="460" alt="CAD sweep showing the camera holder rotating around the final servo"> |
 | The first five joints keep their original axes. | The camera tilts through the simulated ±90° range. |
 
 ## Two parts to print
@@ -44,7 +44,7 @@ The STL files above are oriented for printing. The files under `robot/` and `ben
 
 | Build plate orientation | Rear connector and strain relief |
 | :---: | :---: |
-| ![Both prints on their intended bed faces](docs/impression.jpg) | ![Rear camera view with servo hidden for clarity](docs/arriere.jpg) |
+| <img src="docs/impression.jpg" width="460" alt="Both prints on their intended bed faces"> | <img src="docs/arriere.jpg" width="460" alt="Rear camera view with servo hidden for clarity"> |
 
 The modeled loop is a rigid envelope. It cannot predict cable twisting, drag, minimum bend radius under load or the slack needed beyond the wrist.
 

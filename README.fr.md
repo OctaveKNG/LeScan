@@ -11,7 +11,7 @@ LeScan transforme la pince du **SO-101 Follower** en poignet caméra pour étudi
 
 | Bras complet | Inclinaison de la caméra en CAO |
 | :---: | :---: |
-| ![Bras avec caméra inclinée à −50°](docs/bras_complet.jpg) | ![Balayage simulé de J6 de −90 à +90 degrés](docs/tilt.gif) |
+| <img src="docs/bras_complet.jpg" width="460" alt="Bras avec caméra inclinée à −50°"> | <img src="docs/tilt.gif" width="460" alt="Balayage simulé de J6 de −90 à +90 degrés"> |
 
 ## Fabriquer deux pièces
 
@@ -31,7 +31,7 @@ Ouvrir [l’assemblage STEP](hardware/Assembly.step), puis le [guide illustré](
 
 | Orientation d’impression | Prise et reprise d’effort, servo masqué |
 | :---: | :---: |
-| ![Les deux pièces sur leurs faces d’impression](docs/impression.jpg) | ![Vue de l’arrière et du collier](docs/arriere.jpg) |
+| <img src="docs/impression.jpg" width="460" alt="Les deux pièces sur leurs faces d’impression"> | <img src="docs/arriere.jpg" width="460" alt="Vue de l’arrière et du collier"> |
 
 ## Contrôles de la V1
 
